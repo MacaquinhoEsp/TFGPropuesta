@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Veterinario - VetCt Clínica Veterinaria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                Vet<span>Ct</span>
+            </a>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="tel:+34123456789" class="btn-header"><i class="fas fa-phone"></i> +34 123 456 789</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Blog Veterinario</h1>
+                <p>Consejos, noticias y artículos sobre el cuidado de tus mascotas</p>
+            </div>
+        </section>
+
+        <section class="blog">
+            <div class="container">
+                <div class="blog-filters">
+                    <button class="filter-btn active" data-category="todos">Todos</button>
+                    <button class="filter-btn" data-category="cuidados">Cuidados</button>
+                    <button class="filter-btn" data-category="salud">Salud</button>
+                    <button class="filter-btn" data-category="alimentacion">Alimentación</button>
+                    <button class="filter-btn" data-category="comportamiento">Comportamiento</button>
+                    <button class="filter-btn" data-category="noticias">Noticias</button>
+                </div>
+
+                <div class="blog-grid" id="blog-posts">
+                    <article class="blog-post" data-category="cuidados">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cuidado dental en mascotas">
+                            <span class="post-category">Cuidados</span>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> 15 Mar, 2024</span>
+                                <span class="post-author"><i class="far fa-user"></i> Dr. Martínez</span>
+                            </div>
+                            <h2 class="post-title">Cuidado dental: La importancia de la higiene bucal en perros y gatos</h2>
+                            <p class="post-excerpt">La salud dental es fundamental para el bienestar general de tu mascota. Aprende cómo prevenir problemas comunes y mantener una sonrisa saludable.</p>
+                            <a href="https://www.anicura.es/consejos-de-salud/otros-animales/consejos-de-salud-para-mascotas/la-higiene-bucodental-de-nuestras-mascotas/" class="read-more">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="alimentacion">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1519098901909-b1553a1190af?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Alimentación para cachorros">
+                            <span class="post-category">Alimentación</span>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> 8 Mar, 2024</span>
+                                <span class="post-author"><i class="far fa-user"></i> Dra. García</span>
+                            </div>
+                            <h2 class="post-title">Guía completa de alimentación para cachorros: ¿Qué, cuándo y cuánto?</h2>
+                            <p class="post-excerpt">Descubre los requisitos nutricionales específicos para cachorros y cómo establecer buenos hábitos alimenticios desde el primer día.</p>
+                            <a href="https://www.purina.com/es/articulos/perro/cachorro/alimentacion/cuanto-hay-que-alimentar-a-un-cachorro" class="read-more">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="salud">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Prevención de parásitos">
+                            <span class="post-category">Salud</span>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> 1 Mar, 2024</span>
+                                <span class="post-author"><i class="far fa-user"></i> Dr. López</span>
+                            </div>
+                            <h2 class="post-title">Prevención de parásitos: Guía esencial para proteger a tu mascota</h2>
+                            <p class="post-excerpt">Conoce los parásitos más comunes, sus riesgos y las mejores estrategias de prevención para mantener a tu mascota sana todo el año.</p>
+                            <a href="https://hospitalveterinariocantabria.es/parasitos-intestinales-en-perros/" class="read-more">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="comportamiento">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1560743641-3914f2c45636?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ansiedad por separación">
+                            <span class="post-category">Comportamiento</span>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> 22 Feb, 2024</span>
+                                <span class="post-author"><i class="far fa-user"></i> Dra. Rodríguez</span>
+                            </div>
+                            <h2 class="post-title">Ansiedad por separación en perros: Cómo identificarla y tratarla</h2>
+                            <p class="post-excerpt">Aprende a reconocer los signos de ansiedad por separación y descubre técnicas efectivas para ayudar a tu perro a sentirse más seguro.</p>
+                            <a href="https://www.anicura.es/consejos-de-salud/perro/consejos-de-salud/ansiedad-por-separacion-en-perros-sintomas-y-tratamiento/" class="read-more">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="noticias">
+                        <div class="post-image">
+                            <img src="https://images.pexels.com/photos/1170986/pexels-photo-1170986.jpeg" alt="Nuevas vacunas">
+                            <span class="post-category">Noticias</span>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> 15 Feb, 2024</span>
+                                <span class="post-author"><i class="far fa-user"></i> VetCt Team</span>
+                            </div>
+                            <h2 class="post-title">Avances en vacunación felina: Nuevas opciones para proteger a tu gato</h2>
+                            <p class="post-excerpt">Te presentamos las últimas innovaciones en vacunación felina y cómo estas pueden beneficiar la salud de tu gato a largo plazo.</p>
+                            <a href="https://hospitalveterinariocantabria.es/vacunas-para-gatos/" class="read-more">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="cuidados">
+                        <div class="post-image">
+                            <img src="https://images.pexels.com/photos/8498847/pexels-photo-8498847.jpeg" alt="Cuidado del pelaje">
+                            <span class="post-category">Cuidados</span>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar"></i> 8 Feb, 2024</span>
+                                <span class="post-author"><i class="far fa-user"></i> Dr. Martínez</span>
+                            </div>
+                            <h2 class="post-title">Mantenimiento del pelaje según la raza: Consejos profesionales</h2>
+                            <p class="post-excerpt">Cada raza tiene necesidades específicas de cuidado del pelaje. Descubre cómo mantener el pelo de tu mascota sano y brillante.</p>
+                            <a href="https://www.anicura.es/consejos-de-salud/perro/consejos-de-salud/como-cuidar-el-pelo-de-mi-mascota/" class="read-more">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="pagination">
+                    <button id="prev-page" class="btn btn-outline"><i class="fas fa-chevron-left"></i> Anterior</button>
+                    <span id="page-info">Página 1 de 3</span>
+                    <button id="next-page" class="btn btn-outline">Siguiente <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Suscríbete a nuestro boletín</h2>
+                    <p>Recibe consejos veterinarios y ofertas especiales directamente en tu email</p>
+                    <form id="newsletter-form" class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit" class="btn btn-primary">Suscribirse</button>
+                    </form>
+                    <p class="newsletter-note">Respetamos tu privacidad. Puedes darte de baja en cualquier momento.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-paw"></i>
+                        Vet<span>Ct</span>
+                    </a>
+                    <p>Clínica veterinaria profesional dedicada al cuidado integral de tus mascotas con atención personalizada y tecnología de vanguardia.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="servicios.html#consulta">Consulta general</a></li>
+                        <li><a href="servicios.html#vacunacion">Vacunación</a></li>
+                        <li><a href="servicios.html#cirugias">Cirugías</a></li>
+                        <li><a href="servicios.html#urgencias">Urgencias 24h</a></li>
+                        <li><a href="servicios.html#estetica">Estética</a></li>
+                        <li><a href="servicios.html#laboratorio">Laboratorio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="privacidad.html">Política de privacidad</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i>C. San Francisco, 5, 30202 Cartagena, Murcia</li>
+                        <li><i class="fas fa-phone"></i> +34 123 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@vetct.com</li>
+                        <li><i class="fas fa-clock"></i> L-V: 9:00-20:00, S: 10:00-14:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> VetCt Clínica Veterinaria. Todos los derechos reservados.</p>
+                <p>Diseño profesional para el cuidado de tus mascotas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetCt - Clínica Veterinaria Profesional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                Vet<span>Ct</span>
+            </a>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="faq.html">Preguntas Frecuentes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="tel:+34123456789" class="btn-header"><i class="fas fa-phone"></i> +34 123 456 789</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Cuidamos de tus mascotas como si fueran nuestras</h1>
+                <p class="hero-subtitle">Atención profesional, cercana y adaptada a cada caso.</p>
+                <div class="hero-buttons">
+                    <a href="servicios.html" class="btn btn-primary">Ver servicios</a>
+                    <a href="contacto.html" class="btn btn-secondary">Pedir cita</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Featured Services -->
+    <section class="featured-services">
+        <div class="container">
+            <h2 class="section-title">Servicios destacados</h2>
+            <p class="section-subtitle">Ofrecemos una amplia gama de servicios veterinarios para el cuidado integral de tu mascota</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Consulta general</h3>
+                    <p>Revisiones completas, diagnóstico inicial y seguimiento personalizado para garantizar la salud de tu mascota.</p>
+                    <a href="servicios.html#consulta" class="service-link">Más información <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3>Vacunación</h3>
+                    <p>Protocolos de vacunación adaptados a cada etapa de vida y necesidades específicas de tu animal de compañía.</p>
+                    <a href="servicios.html#vacunacion" class="service-link">Más información <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3>Emergencias 24h</h3>
+                    <p>Atención inmediata en casos críticos las 24 horas del día, los 365 días del año. Tu mascota siempre protegida.</p>
+                    <a href="servicios.html#urgencias" class="service-link">Más información <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre nosotros</h2>
+                    <p>En <strong>VetCt</strong> trabajamos con un equipo profesional que combina experiencia y vocación. Nuestros veterinarios cuentan con años de experiencia y formación continua en las últimas técnicas veterinarias.</p>
+                    <p>Nuestro objetivo es ofrecer un trato cercano y soluciones efectivas para cada mascota, entendiendo que cada animal es único y requiere atención personalizada.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Equipo certificado</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Tecnología de vanguardia</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Atención personalizada</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="img/Logo Veterinaria Gato y Perro Moderno Azul.png" alt="Equipo de VetCt" class="team-image">
+                    <div class="experience-badge">
+                        <span class="years">15+</span>
+                        <span class="label">Años de experiencia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <p>"Llevo a mi perro Max a VetCt desde que era un cachorro. El trato es excepcional y siempre me explican todo con detalle. ¡Muy recomendables!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="María García">
+                        <div>
+                            <h4>María García</h4>
+                            <span>Dueña de Max (Golden Retriever)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Cuando mi gata Luna tuvo una emergencia por la noche, me atendieron inmediatamente. Profesionales y muy humanos. Gracias por cuidar de ella."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Carlos López">
+                        <div>
+                            <h4>Carlos López</h4>
+                            <span>Dueño de Luna (Gata Siamesa)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"El servicio de estética es fantástico. A mi perro Milo le encanta ir porque lo miman mucho. Siempre sale feliz y con un pelaje brillante."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Ana Rodríguez">
+                        <div>
+                            <h4>Ana Rodríguez</h4>
+                            <span>Dueña de Milo (Caniche)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Necesitas ayuda para tu mascota?</h2>
+                <p>No dudes en contactarnos. Estamos aquí para proporcionar la mejor atención veterinaria.</p>
+                <div class="cta-buttons">
+                    <a href="contacto.html" class="btn btn-primary btn-large">Solicitar cita</a>
+                    <a href="tel:+34600000000" class="btn btn-secondary btn-large">
+                        <i class="fas fa-phone"></i> Llamar ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-paw"></i>
+                        Vet<span>Ct</span>
+                    </a>
+                    <p>Clínica veterinaria profesional dedicada al cuidado integral de tus mascotas con atención personalizada y tecnología de vanguardia.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="servicios.html#consulta">Consulta general</a></li>
+                        <li><a href="servicios.html#vacunacion">Vacunación</a></li>
+                        <li><a href="servicios.html#cirugias">Cirugías</a></li>
+                        <li><a href="servicios.html#urgencias">Urgencias 24h</a></li>
+                        <li><a href="servicios.html#estetica">Estética</a></li>
+                        <li><a href="servicios.html#laboratorio">Laboratorio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="faq.html">Preguntas frecuentes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="privacidad.html">Política de privacidad</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i>C. San Francisco, 5, 30202 Cartagena, Murcia </li>
+                        <li><i class="fas fa-phone"></i> +34 123 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@vetct.com</li>
+                        <li><i class="fas fa-clock"></i> L-V: 9:00-20:00, S: 10:00-14:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 VetCt Clínica Veterinaria. Todos los derechos reservados.</p>
+                <p>Diseño profesional para el cuidado de tus mascotas.</p>
+            </div>
+        </div>
+        
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

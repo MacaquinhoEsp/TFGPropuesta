@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas Frecuentes - VetCt Clínica Veterinaria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                Vet<span>Ct</span>
+            </a>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="faq.html" class="active">Preguntas Frecuentes</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="tel:+34123456789" class="btn-header"><i class="fas fa-phone"></i> +34 123 456 789</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Preguntas Frecuentes</h1>
+                <p>Encuentra respuestas a las dudas más comunes sobre el cuidado de tus mascotas</p>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <div class="faq-search">
+                    <input type="text" id="faq-search" placeholder="Buscar preguntas...">
+                    <i class="fas fa-search"></i>
+                </div>
+
+                <div class="faq-categories">
+                    <h3>Categorías</h3>
+                    <div class="categories-list">
+                        <button class="category-btn active" data-category="todas">Todas</button>
+                        <button class="category-btn" data-category="vacunacion">Vacunación</button>
+                        <button class="category-btn" data-category="cuidados">Cuidados</button>
+                        <button class="category-btn" data-category="urgencias">Urgencias</button>
+                        <button class="category-btn" data-category="citas">Citas</button>
+                        <button class="category-btn" data-category="pagos">Pagos</button>
+                    </div>
+                </div>
+
+                <div class="faq-list" id="faq-container">
+                    <div class="faq-item" data-category="vacunacion">
+                        <div class="faq-question">
+                            <h3>¿A qué edad debo vacunar a mi cachorro?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Los cachorros deben recibir su primera vacuna entre las 6 y 8 semanas de edad, con refuerzos cada 3-4 semanas hasta los 4 meses. El protocolo exacto puede variar según la raza y el historial de salud, por lo que recomendamos una consulta inicial para establecer un calendario personalizado.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="cuidados">
+                        <div class="faq-question">
+                            <h3>¿Con qué frecuencia debo desparasitar a mi mascota?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Se recomienda desparasitar internamente cada 3 meses y externamente mensualmente, especialmente en épocas de calor. Para mascotas con acceso al exterior o que conviven con otros animales, puede ser necesario un protocolo más frecuente. Consulta con nuestro equipo para recomendaciones específicas.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="urgencias">
+                        <div class="faq-question">
+                            <h3>¿Qué debo hacer en caso de emergencia?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Llame inmediatamente al <strong>+34 123 456 789</strong>. Nuestro servicio de urgencias está disponible 24/7. Si es posible, mantenga a su mascota tranquila y evite moverla si sospecha de fracturas. Para intoxicaciones, traiga el producto o planta ingerida si está disponible.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="citas">
+                        <div class="faq-question">
+                            <h3>¿Necesito cita previa para las consultas?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sí, recomendamos pedir cita previa para garantizar la mejor atención y reducir los tiempos de espera. Para urgencias no es necesaria cita previa. Puede solicitar cita a través de nuestro formulario online, por teléfono o en persona en la clínica.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="pagos">
+                        <div class="faq-question">
+                            <h3>¿Aceptan seguros de mascotas?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sí, trabajamos con las principales compañías de seguros para mascotas. Algunas de las aseguradoras con las que colaboramos incluyen: Mapfre, Santalucía, Peluditos, y Kiwoko. Traiga su póliza en la primera visita para que podamos gestionar los trámites directamente.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="cuidados">
+                        <div class="faq-question">
+                            <h3>¿Puedo visitar a mi mascota si está hospitalizada?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sí, en horarios establecidos. Las visitas son de lunes a viernes de 16:00 a 18:00 y sábados de 11:00 a 13:00. Para casos críticos en UCI, las visitas se coordinan individualmente con el veterinario responsable. Limitamos a 2 personas por visita y 15 minutos de duración.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="vacunacion">
+                        <div class="faq-question">
+                            <h3>¿Es obligatoria la vacuna de la rabia?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Sí, en la Región de Murcia la vacuna contra la rabia es obligatoria para perros mayores de 3 meses. Se requiere una dosis anual de refuerzo. Es necesaria para obtener la licencia municipal y para viajar al extranjero. Mantenemos un registro oficial de todas las vacunaciones realizadas.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="citas">
+                        <div class="faq-question">
+                            <h3>¿Qué documentos necesito para la primera visita?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Para la primera visita necesitará: DNI del propietario, cartilla de vacunaciones previas (si las tiene), y cualquier informe médico anterior. Si su mascota tiene microchip, traiga el número de identificación. Para animales de razas potencialmente peligrosas, se requiere la licencia municipal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-contact">
+                    <h3>¿No encuentras tu pregunta?</h3>
+                    <p>Contáctanos y nuestro equipo te responderá en menos de 24 horas</p>
+                    <a href="contacto.html" class="btn btn-primary">Contactar ahora</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-paw"></i>
+                        Vet<span>Ct</span>
+                    </a>
+                    <p>Clínica veterinaria profesional dedicada al cuidado integral de tus mascotas con atención personalizada y tecnología de vanguardia.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="servicios.html#consulta">Consulta general</a></li>
+                        <li><a href="servicios.html#vacunacion">Vacunación</a></li>
+                        <li><a href="servicios.html#cirugias">Cirugías</a></li>
+                        <li><a href="servicios.html#urgencias">Urgencias 24h</a></li>
+                        <li><a href="servicios.html#estetica">Estética</a></li>
+                        <li><a href="servicios.html#laboratorio">Laboratorio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="privacidad.html">Política de privacidad</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i>C. San Francisco, 5, 30202 Cartagena, Murcia</li>
+                        <li><i class="fas fa-phone"></i> +34 123 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@vetct.com</li>
+                        <li><i class="fas fa-clock"></i> L-V: 9:00-20:00, S: 10:00-14:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> VetCt Clínica Veterinaria. Todos los derechos reservados.</p>
+                <p>Diseño profesional para el cuidado de tus mascotas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/faq.js"></script>
+</body>
+</html>

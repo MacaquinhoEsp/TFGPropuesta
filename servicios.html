@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - VetCt Clínica Veterinaria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                Vet<span>Ct</span>
+            </a>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html" class="active">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="faq.html">Preguntas Frecuentes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="tel:+34600000000" class="btn-header"><i class="fas fa-phone"></i> +34 123 456 789</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Nuestros Servicios</h1>
+                <p>Ofrecemos atención veterinaria integral para todas las necesidades de tu mascota</p>
+            </div>
+        </section>
+
+        <!-- All Services -->
+        <section class="all-services">
+            <div class="container">
+                <div class="service-detail" id="consulta">
+                    <div class="service-detail-content">
+                        <h2><i class="fas fa-stethoscope"></i> Consulta general</h2>
+                        <p>Revisiones completas, diagnóstico inicial y seguimiento personalizado para garantizar la salud de tu mascota a lo largo de todas las etapas de su vida.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Exámenes físicos completos</li>
+                            <li><i class="fas fa-check"></i> Diagnóstico y plan de tratamiento</li>
+                            <li><i class="fas fa-check"></i> Seguimiento de enfermedades crónicas</li>
+                            <li><i class="fas fa-check"></i> Asesoramiento nutricional</li>
+                            <li><i class="fas fa-check"></i> Control de peso y desarrollo</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-primary">Pedir cita</a>
+                    </div>
+                    <div class="service-detail-image">
+                        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Consulta veterinaria">
+                    </div>
+                </div>
+
+                <div class="service-detail" id="vacunacion">
+                    <div class="service-detail-image">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Vacunación de mascotas">
+                    </div>
+                    <div class="service-detail-content">
+                        <h2><i class="fas fa-syringe"></i> Vacunación</h2>
+                        <p>Protocolos de vacunación adaptados a cada etapa de vida y necesidades específicas de tu animal de compañía, siguiendo las directrices veterinarias más actualizadas.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Vacunación para cachorros y gatitos</li>
+                            <li><i class="fas fa-check"></i> Vacunas anuales de refuerzo</li>
+                            <li><i class="fas fa-check"></i> Vacunación contra la rabia</li>
+                            <li><i class="fas fa-check"></i> Vacunas específicas por región</li>
+                            <li><i class="fas fa-check"></i> Pasaporte comunitario para mascotas</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-primary">Solicitar información</a>
+                    </div>
+                </div>
+
+                <div class="service-detail" id="cirugias">
+                    <div class="service-detail-content">
+                        <h2><i class="fas fa-scalpel"></i> Cirugías</h2>
+                        <p>Intervenciones quirúrgicas programadas y de urgencia realizadas con las más altas medidas de seguridad y los protocolos anestésicos más avanzados.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Cirugía general y especializada</li>
+                            <li><i class="fas fa-check"></i> Esterilizaciones y castraciones</li>
+                            <li><i class="fas fa-check"></i> Cirugía dental avanzada</li>
+                            <li><i class="fas fa-check"></i> Cirugía ortopédica</li>
+                            <li><i class="fas fa-check"></i> Monitorización postoperatoria</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-primary">Consultar cirugías</a>
+                    </div>
+                    <div class="service-detail-image">
+                        <img src="/img/pexels-juanjo-7121954.jpg" alt="Quirófano veterinario">
+                    </div>
+                </div>
+
+                <div class="service-detail" id="urgencias">
+                    <div class="service-detail-image">
+                        <img src="https://images.unsplash.com/photo-1581888227599-779811939961?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Urgencias veterinarias">
+                    </div>
+                    <div class="service-detail-content">
+                        <h2><i class="fas fa-ambulance"></i> Urgencias 24h</h2>
+                        <p>Atención inmediata en casos críticos las 24 horas del día, los 365 días del año. Equipo especializado en emergencias veterinarias disponible siempre que nos necesites.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Atención urgente 24/7</li>
+                            <li><i class="fas fa-check"></i> Equipo de emergencias especializado</li>
+                            <li><i class="fas fa-check"></i> UCI veterinaria</li>
+                            <li><i class="fas fa-check"></i> Hospitalización</li>
+                            <li><i class="fas fa-check"></i> Transporte de emergencia disponible</li>
+                        </ul>
+                        <a href="tel:+34600000000" class="btn btn-emergency">
+                            <i class="fas fa-phone"></i> Llamar en emergencia
+                        </a>
+                    </div>
+                </div>
+
+                <div class="service-detail" id="estetica">
+                    <div class="service-detail-content">
+                        <h2><i class="fas fa-spa"></i> Estética</h2>
+                        <p>Servicios de peluquería y estética canina y felina realizados por profesionales con productos de alta calidad y técnicas adaptadas a cada tipo de pelaje.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Baño y secado profesional</li>
+                            <li><i class="fas fa-check"></i> Corte de pelo a tijera y máquina</li>
+                            <li><i class="fas fa-check"></i> Cepillado y desenredado</li>
+                            <li><i class="fas fa-check"></i> Limpieza de oídos y corte de uñas</li>
+                            <li><i class="fas fa-check"></i> Productos hipoalergénicos disponibles</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-primary">Reservar cita de estética</a>
+                    </div>
+                    <div class="service-detail-image">
+                        <img src="/img/peluquería.jpg" alt="Estética para mascotas">
+                    </div>
+                </div>
+
+                <div class="service-detail" id="laboratorio">
+                    <div class="service-detail-image">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Laboratorio veterinario">
+                    </div>
+                    <div class="service-detail-content">
+                        <h2><i class="fas fa-flask"></i> Laboratorio</h2>
+                        <p>Análisis clínicos y pruebas diagnósticas con resultados rápidos y precisos para un diagnóstico certero y un tratamiento adecuado.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Análisis de sangre y orina</li>
+                            <li><i class="fas fa-check"></i> Pruebas de alergia</li>
+                            <li><i class="fas fa-check"></i> Diagnóstico por imagen (radiología, ecografía)</li>
+                            <li><i class="fas fa-check"></i> Citologías y biopsias</li>
+                            <li><i class="fas fa-check"></i> Resultados en 24-48 horas</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-primary">Consultar pruebas</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing">
+            <div class="container">
+                <h2 class="section-title">Planes de salud para tu mascota</h2>
+                <p class="section-subtitle">Elige el plan que mejor se adapte a las necesidades de tu compañero</p>
+                
+                <div class="pricing-cards">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Plan Básico</h3>
+                            <div class="price">€25<span>/mes</span></div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 1 consulta general al año</li>
+                            <li><i class="fas fa-check"></i> Vacunación anual básica</li>
+                            <li><i class="fas fa-check"></i> Desparasitación externa</li>
+                            <li><i class="fas fa-times"></i> Urgencias 24h</li>
+                            <li><i class="fas fa-times"></i> Análisis de sangre</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-outline">Contratar plan</a>
+                    </div>
+                    
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Recomendado</div>
+                        <div class="pricing-header">
+                            <h3>Plan Completo</h3>
+                            <div class="price">€45<span>/mes</span></div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 2 consultas generales al año</li>
+                            <li><i class="fas fa-check"></i> Vacunación completa anual</li>
+                            <li><i class="fas fa-check"></i> Desparasitación interna y externa</li>
+                            <li><i class="fas fa-check"></i> Descuento en urgencias 24h</li>
+                            <li><i class="fas fa-check"></i> 1 análisis de sangre anual</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-primary">Contratar plan</a>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Plan Premium</h3>
+                            <div class="price">€65<span>/mes</span></div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Consultas ilimitadas</li>
+                            <li><i class="fas fa-check"></i> Todas las vacunas incluidas</li>
+                            <li><i class="fas fa-check"></i> Desparasitación completa</li>
+                            <li><i class="fas fa-check"></i> Cobertura en urgencias 24h</li>
+                            <li><i class="fas fa-check"></i> 2 análisis de sangre anuales</li>
+                        </ul>
+                        <a href="contacto.html" class="btn btn-outline">Contratar plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>¿Tienes dudas sobre nuestros servicios?</h2>
+                    <p>Nuestro equipo está disponible para asesorarte sobre el mejor cuidado para tu mascota.</p>
+                    <div class="cta-buttons">
+                        <a href="contacto.html" class="btn btn-primary btn-large">Contactar ahora</a>
+                        <a href="tel:+34600000000" class="btn btn-secondary btn-large">
+                            <i class="fas fa-phone"></i> Llamar para consulta
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-paw"></i>
+                        Vet<span>Ct</span>
+                    </a>
+                    <p>Clínica veterinaria profesional dedicada al cuidado integral de tus mascotas con atención personalizada y tecnología de vanguardia.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="servicios.html#consulta">Consulta general</a></li>
+                        <li><a href="servicios.html#vacunacion">Vacunación</a></li>
+                        <li><a href="servicios.html#cirugias">Cirugías</a></li>
+                        <li><a href="servicios.html#urgencias">Urgencias 24h</a></li>
+                        <li><a href="servicios.html#estetica">Estética</a></li>
+                        <li><a href="servicios.html#laboratorio">Laboratorio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="faq.html">Preguntas frecuentes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="privacidad.html">Política de privacidad</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Calle Principal 45, 28001 Madrid</li>
+                        <li><i class="fas fa-phone"></i> +34 600 000 000</li>
+                        <li><i class="fas fa-envelope"></i> info@vetct.com</li>
+                        <li><i class="fas fa-clock"></i> L-V: 9:00-20:00, S: 10:00-14:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 VetCt Clínica Veterinaria. Todos los derechos reservados.</p>
+                <p>Diseño profesional para el cuidado de tus mascotas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
